@@ -45,3 +45,6 @@ Frontend Development training program.
 Junior Frontend Developer | Future Full Stack Developer
 
 Open to freelance and remote opportunities.
+## 🌐 Live Demo
+
+[Click here to explore NutriPlan](https://rokasaad867-cyber.github.io/Nutriplan/)
